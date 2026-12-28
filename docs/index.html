@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bus Route Stories: Bus Puzzle · AndroidProgrammer</title>
+<meta name="description" content="A bus puzzle across five cities and 500 stops. Explore screenshots and contact AndroidProgrammer.">
+<link rel="icon" href="assets/icon-512.png">
+<style>
+@font-face{font-family:Route;src:url(assets/heavy.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#e4f8ff;color:#12375a;font:17px/1.6 system-ui,sans-serif}
+:lang(en) [lang=zh],html[lang=zh] [lang=en]{display:none}
+a,button{color:inherit;text-underline-offset:4px}
+button{font:inherit;cursor:pointer}
+header,footer,main,.line{width:min(1140px,90%);margin:auto}
+header,footer,.brand,.nav,.line,.controls{display:flex;align-items:center;justify-content:space-between}
+header{padding:24px 0}
+.brand,.nav{gap:12px;font:18px Route,sans-serif}
+.brand img{width:46px;border-radius:13px}
+.nav{gap:25px}
+.nav button{background:white;border:2px solid;border-radius:23px;padding:6px 16px;font-size:15px}
+main{display:grid;grid-template-columns:46% 54%;align-items:center;padding:42px 0 22px}
+.status{font:16px Route,sans-serif;color:#006856}
+.status:before{content:"";display:inline-block;width:10px;height:10px;background:#008974;border-radius:50%;margin-right:10px}
+h1{font:clamp(62px,7.5vw,106px)/.94 Route,system-ui;letter-spacing:-.05em;margin:25px 0 28px}
+h1 strong{display:block;color:#00786e;font-weight:inherit}
+html[lang=zh] h1{font:bold clamp(48px,6.8vw,90px)/1.15 system-ui}
+p{max-width:420px;margin:16px 0}
+.info{font-size:15px;font-weight:600}
+.gallery{min-width:0;text-align:center}
+.frames{position:relative;height:clamp(340px,40vw,506px)}
+.frames img{position:absolute;height:100%;width:auto;top:0;left:50%;border:6px solid #12375a;border-radius:8%/5%;box-shadow:0 14px 18px #12375a30;background:white}
+.frames .left{transform:translate(-99%,2%) scale(.79) rotate(-11deg)}
+.frames .right{transform:translate(-1%,2%) scale(.79) rotate(11deg)}
+.frames .current{transform:translateX(-50%)}
+.controls{margin:28px auto 0;width:min(92%,330px);font:17px Route,sans-serif}
+.controls button{width:46px;height:46px;border:2px solid #12375a;border-radius:50%;background:#ffcb44;box-shadow:0 3px #12375a;font:24px system-ui}
+button:hover{background:#fff}
+button:active{transform:translateY(2px)}
+.route{margin-top:34px;padding:30px 0;background:#12375a;color:#fff}
+.line{position:relative;font:17px Route,system-ui}
+.line:before{content:"";position:absolute;top:8px;width:100%;height:5px;background:#ffcb44}
+.line div{position:relative;text-align:center;flex:1}
+.line div:before{content:"";display:block;margin:0 auto 11px;width:13px;height:13px;border:4px solid #ffcb44;background:#12375a;border-radius:50%}
+footer{padding:28px 0;gap:16px;flex-wrap:wrap;font-size:15px}
+footer a{font-weight:600}
+@media(max-width:800px){
+main{display:block;text-align:center;padding-top:20px}
+h1{font-size:clamp(48px,12vw,76px);margin:16px 0}
+p{margin:14px auto}.gallery{margin-top:32px}.frames{height:min(84vw,440px)}
+.brand,.nav{font-size:15px;gap:7px}.brand img{width:34px}.nav a{display:none}
+.line{font-size:clamp(11px,3.2vw,16px)}footer{justify-content:center}
+footer b{width:100%;text-align:center}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><img src="assets/icon-512.png" alt="">AndroidProgrammer</div>
+<div class="nav"><a href="mailto:1934390317@qq.com"><span lang="en">Contact</span><span lang="zh">联系我们</span></a><button id="lang">中文</button></div>
+</header>
+<main>
+<section>
+<div class="status"><span lang="en">Coming soon to Android</span><span lang="zh">Android 版即将上线</span></div>
+<h1><span lang="en">Bus Route<strong>Stories</strong></span><span lang="zh">巴士环游记</span></h1>
+<div lang="en">
+<p>The first rider needs a red bus. Can you clear a path before all four bays fill up?</p>
+<p>Tap each bus to send it along its arrow. Match the queue one color at a time, or line up a chain of departures across 500 stops in five cities.</p>
+<p class="info">Free to play · Contains ads · Ages 13+</p>
+</div>
+<div lang="zh">
+<p>队首的乘客在等红色巴士。你能在四个车位停满之前，为它让出一条路吗？</p>
+<p>点击巴士，沿箭头方向发车。乘客依次登上同色巴士。选对发车时机，一步就能让多辆车接连出发。穿越五座城市，挑战 500 个站点。</p>
+<p class="info">免费下载 · 含广告 · 适合 13 岁及以上玩家</p>
+</div>
+</section>
+<section class="gallery">
+<div class="frames">
+<img class="left" alt="" src="assets/en8.png">
+<img class="right" alt="" src="assets/en1.png">
+<img class="current" alt="Bus puzzle" src="assets/en2.png">
+</div>
+<div class="controls"><button id="prev" aria-label="Previous screenshot">←</button><span id="caption" aria-live="polite">London</span><button id="next" aria-label="Next screenshot">→</button></div>
+</section>
+</main>
+<div class="route"><div class="line">
+<div><span lang="en">London</span><span lang="zh">伦敦</span></div>
+<div><span lang="en">Paris</span><span lang="zh">巴黎</span></div>
+<div><span lang="en">Sapporo</span><span lang="zh">札幌</span></div>
+<div><span lang="en">New York</span><span lang="zh">纽约</span></div>
+<div><span lang="en">Rio</span><span lang="zh">里约</span></div>
+</div></div>
+<footer><b>© AndroidProgrammer</b><a href="mailto:1934390317@qq.com">1934390317@qq.com</a>
+<a id="privacy" href="https://lyyandroids.github.io/bus-route-stories-legal/privacy.html#en"><span lang="en">Privacy policy</span><span lang="zh">隐私政策</span></a>
+<a id="terms" href="https://lyyandroids.github.io/bus-route-stories-legal/terms.html#en"><span lang="en">Terms of use</span><span lang="zh">使用条款</span></a></footer>
+<script>
+const el=id=>document.getElementById(id);
+const slides=[[2,'Clear the way','停车场解谜'],[1,'Rush Hour','高峰挑战'],[5,'Rio route','里约路线'],[7,'City passport','城市护照'],[8,'Daily challenge','每日挑战']];
+let index=0, zh=navigator.language.startsWith('zh');
+function render(){
+  const locale=zh?'zh':'en';
+  document.documentElement.lang=locale;
+  el('lang').textContent=zh?'English':'中文';
+  el('prev').ariaLabel=zh?'上一张截图':'Previous screenshot';
+  el('next').ariaLabel=zh?'下一张截图':'Next screenshot';
+  for(const id of ['privacy','terms']) el(id).hash=locale;
+  for(const [selector,offset] of [['left',-1],['right',1],['current',0]]){
+    const slide=slides[(index+offset+slides.length)%slides.length];
+    const img=document.querySelector('.'+selector);
+    img.src='assets/'+locale+slide[0]+'.png';
+    if(!offset) el('caption').textContent=img.alt=slide[zh?2:1];
+  }
+}
+el('lang').onclick=()=>{zh=!zh;render()};
+el('prev').onclick=()=>{index=(index+slides.length-1)%slides.length;render()};
+el('next').onclick=()=>{index=(index+1)%slides.length;render()};
+render();
+</script>
+</body></html>
