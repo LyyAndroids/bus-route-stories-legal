@@ -18,10 +18,10 @@ nav{border-top:1px solid #b6c9c7;padding-top:1rem;margin-top:2rem}
 </style>
 <body>
 <header><b>Bus Route Stories</b><span><a href="#en">English</a> · <a href="#zh" lang="zh-CN">简体中文</a></span></header>
-<aside>Bus Route Stories: Bus Puzzle · 巴士环游记<br>
+<aside>Bus Route Stories: Bus Puzzle · 巴士环游记：停车场解谜<br>
 Developer / 开发者　AndroidProgrammer<br>
 Contact the developer / 联系开发者　<a href="mailto:1934390317@qq.com">1934390317@qq.com</a><br>
-Effective date / 生效日期　<time datetime="2026-12-28">2026-12-28</time></aside>
+Effective date / 生效日期　<time datetime="2026-12-29">2026-12-29</time></aside>
 <main>
 <article style="scroll-margin-top:22rem" id="zh" lang="zh-CN">
 <h1>隐私政策</h1>
@@ -41,19 +41,35 @@ Effective date / 生效日期　<time datetime="2026-12-28">2026-12-28</time></a
 <h2>分享与评价</h2>
 <p>选择分享后，游戏将成绩卡或文字、挑战码和链接交给你选择的应用。收件人可能转发这些内容。分享图片会暂存在应用缓存中，可通过系统设置清理。成绩卡可包含站点、送达乘客数和游戏纪录。挑战码由关卡编号和目标连击数组成，不含玩家账号。游戏在本机解析你输入的挑战码或收到的挑战链接。如果设备已安装游戏，且系统和分享应用支持 busroute 链接，点击邀请链接可尝试打开游戏。</p>
 <p>达到一定通关进度时，游戏可能请求 Google Play 显示评价窗口。你可以跳过。提交后，Google Play 处理评分和评价文字。正式版评价通常公开，封闭测试反馈会私下提供给开发者。你可在 Google Play 或 Google 账号中删除评价。</p>
-<h2>游戏账号与统计</h2>
-<p>游戏进度和成就保存在本机。本版本不登录 Google Play 游戏服务，不上传云存档或排行榜成绩，也未启用 Firebase Analytics、Crashlytics 或 Remote Config。AdMob 仍会按上文说明处理广告互动和诊断信息。</p>
+<h2>Google Play 游戏服务与云存档</h2>
+<p>无需另行注册游戏账号即可离线玩主线关卡。Android 版启动时，Google Play 游戏服务可能按你的账号设置自动登录。你也可以在游戏护照的纪录页面请求登录。游戏会读取 Google 提供的玩家 ID，在本机核对存档归属和待提交的成绩。游戏不会要求你向开发者提供 Google 密码。</p>
+<p>登录后，游戏可能在启动、回到前台或通关时自动向 Google 发送已通关站点、连击纪录、每日挑战日期与成绩及成就进度，以便合并和恢复进度。语言、音量、涂装选择、隐私偏好及未完成的棋局不在这份云存档中。</p>
+<p>游戏还会向 Google 提交成就和排行榜成绩，包括通关站点数、最佳连击、高峰挑战用时及每日挑战连击。其他玩家可能看到你的玩家名、头像、排名和成绩，具体取决于 Google Play 游戏个人资料和可见性设置。关闭使用统计不会关闭这些游戏服务。</p>
+<h2>管理和删除游戏数据</h2>
+<p>清除本机存储或卸载游戏不会自动删除 Google 保存的记录。如需删除此游戏的在线数据，请按照 <a href="https://support.google.com/googleplay/answer/9130646?hl=zh-Hans">Google Play 游戏数据删除指南</a>选择本游戏。删除可能导致成就和进度丢失。Google 按其服务规则和你的账号设置保留和处理记录。删除在线数据不会清除各台设备上的本机副本，再次同步时这些副本可能重新上传。若想重新开始，请先检查各设备的登录设置和本机存档。</p>
+<h2>Firebase 服务</h2>
+<h3>使用统计与崩溃报告（默认关闭）</h3>
+<p>点击游戏左上角的喇叭，在设置中找到“使用统计与崩溃报告”。这个开关默认关闭，同时控制下列两项功能，与广告隐私选择分开。保持关闭也可以正常游玩。</p>
+<p><strong>使用统计（Google Analytics for Firebase）。</strong>开启后，我们会向 Google 发送游戏事件，了解哪些关卡较难、玩家在哪里退出以及广告是否正常展示。数据可包括关卡编号、玩法模式、通关结果、用时、提示和撤销操作、广告展示和奖励、打开分享面板及参与挑战等。自定义事件不包含你输入的挑战码或原始链接。</p>
+<p>Analytics 还可能处理应用实例标识符、设备型号、系统和应用版本、语言、大致地区及使用时长。本应用已关闭 Analytics 对广告 ID 的收集。由于项目与 AdMob 关联，Google 可在两项服务间使用统计和广告收入数据来衡量广告表现。AdMob 自身的数据处理见上文。</p>
+<p><strong>崩溃监控（Firebase Crashlytics）。</strong>开启后，游戏发生崩溃时，Google 可能收到安装标识符、设备及系统信息、应用版本、错误堆栈和原生崩溃诊断数据。报告还可能包括当前关卡、玩法模式和近期操作日志，帮助我们定位和修复故障。关闭自动收集时，设备上仍可能暂存崩溃报告，之后重新开启时可能上传尚未删除的报告。</p>
+<p><strong>如何关闭。</strong>再次点击同一开关即可停止发送新的自定义统计事件。游戏会重置本机 Analytics 数据，并请求删除尚未发送的崩溃报告。关闭 Crashlytics 自动收集要到下次启动才生效，请完全退出游戏后重新打开。关闭开关不会自动删除已经上传的数据。</p>
+<h3>远程配置（独立联网）</h3>
+<p>游戏启动时会读取上次获取的设置，并在后台通过 Firebase Remote Config 检查更新。即使未选择年龄段、未启用广告或关闭了上述开关，也可能向 Google 发出请求。游戏内没有单独关闭远程配置的开关。</p>
+<p>为返回适用的设置，Google 会处理 Firebase 安装标识符、国家或地区代码、语言、时区、系统版本、应用标识、包名和 SDK 版本等信息。我们用它调整插屏广告间隔、每日挑战和评价提示等设置。游戏设置的最短拉取间隔为 12 小时，新设置通常在下次启动时生效。离线时使用缓存或内置默认值。</p>
+<h3>Firebase 数据保留</h3>
+<p>Analytics 的用户和事件数据保留期取决于项目设置。Google 将崩溃堆栈、提取的原生崩溃数据及关联标识符保留 90 天，随后开始从在线和备份系统中删除。Remote Config 使用的安装标识符会保留至收到开发者的删除请求。详见 <a href="https://firebase.google.com/support/privacy?hl=zh-cn">Firebase 隐私与安全说明</a>及 <a href="https://firebase.google.com/docs/android/play-data-disclosure?hl=zh-cn">Android SDK 数据说明</a>。如需申请删除，请使用页首邮箱联系我们。</p>
 <h2>网页与联系邮件</h2>
-<p>你访问托管在 GitHub Pages 上的协议网页时，GitHub 会出于安全目的记录你的 IP 地址。你联系我们时，我们会使用你的邮箱、邮件内容和附件处理请求。反馈奖励异常时，你可以提供关卡、大致时间和设备型号，帮助我们排查问题。请勿发送密码或验证码。</p>
+<p>你访问托管在 GitHub Pages 上的游戏首页或协议页面时，GitHub 会出于安全目的记录你的 IP 地址。你联系我们时，我们会使用你的邮箱、邮件内容和附件处理请求。反馈奖励异常时，你可以提供关卡、大致时间和设备型号，帮助我们排查问题。请勿发送密码或验证码。</p>
 <h2>保存、共享与保护</h2>
 <p>我们使用 QQ 邮箱收发客服邮件。我们仅在处理你的请求、提供客户支持、解决争议及履行法律义务所必要的期限内保留相关邮件和附件。当不再需要这些信息时，我们会将其删除或匿名化处理。Google、GitHub 和 QQ 邮箱可能在你所在国家或地区以外处理信息。各服务商保存数据的期限取决于具体服务、账号设置及适用法律。详见 <a href="https://policies.google.com/privacy?hl=zh-CN">Google 隐私政策</a>及 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
-<p>GitHub Pages 上的协议网页使用 HTTPS。游戏进度保存在应用的本地存储空间。客服邮件保存在 QQ 邮箱中，访问权限取决于邮箱账号的安全和授权设置。依法必须披露信息时，我们仅披露法律要求的内容。</p>
+<p>GitHub Pages 上的游戏首页和协议页面使用 HTTPS。客服邮件保存在 QQ 邮箱中，访问权限取决于邮箱账号的安全和授权设置。依法必须披露信息时，我们仅披露法律要求的内容。</p>
 <h2>你的权利与未成年人保护</h2>
 <p>你可通过页首邮箱申请查阅、更正、复制或删除信息，撤回同意、提出异议或投诉。请说明涉及的功能和数据范围。我们可能需要核实你的身份。对于我们控制的数据，我们会依法处理相关请求。我们无法远程删除仅保存在你设备上的游戏进度，你可按上文说明在 Android 设置中清除。对于服务商独立管理的数据，你可能需要使用其设置或直接联系该服务商。你也可依法向主管机构投诉。</p>
 <p>本游戏面向年满 13 周岁的玩家。未成年人应在监护人指导下使用，并在法律要求时事先取得监护人同意。如怀疑儿童信息被不当处理，请通过页首邮箱联系我们。我们会核查情况，并依法采取必要措施，包括在法律要求时删除我们控制的相关数据。</p>
 <h2>政策更新</h2>
 <p>我们会在本页公布修订后的政策及生效日期。若数据用途或共享方式等发生变化，且适用法律要求另行通知或重新征得同意，我们会按相应要求处理。</p>
-<nav><a href="terms.html#zh">使用条款</a><a href="#en">English</a></nav>
+<nav><a href="index.html#zh">游戏首页</a><a href="terms.html#zh">使用条款</a><a href="#en">English</a></nav>
 </article>
 <article style="scroll-margin-top:22rem" id="en" lang="en">
 <h1>Privacy Policy</h1>
@@ -73,19 +89,35 @@ Effective date / 生效日期　<time datetime="2026-12-28">2026-12-28</time></a
 <h2>Sharing and reviews</h2>
 <p>When you share, the app passes a score card or text, challenge code and link to the app you choose. Recipients may forward them. Temporary images can be cleared from the app cache in system settings. Cards can include the stop, passenger count and game record. A challenge code contains a level number and target combo, without a player account identifier. The game parses entered codes and incoming challenge links locally. If the game is installed and the device and sharing app support busroute links, tapping an invitation may open the game.</p>
 <p>After you clear enough stops, the game may ask Google Play to show an optional review prompt. Google Play processes submitted ratings and text. Production reviews are generally public. Closed-test feedback is shared privately with the developer. You can delete reviews in Google Play or your Google Account.</p>
-<h2>Game accounts and analytics</h2>
-<p>Progress and achievements stay on this device. This version does not sign you in to Google Play Games, upload saves or leaderboard scores, or use Firebase Analytics, Crashlytics or Remote Config. AdMob still processes ad interactions and diagnostics as described above.</p>
+<h2>Google Play Games and cloud saves</h2>
+<p>You can play the main levels offline without creating a separate game account. On Android, Google Play Games may sign you in automatically at launch based on your account settings. You can also request sign-in from My records in the Passport. The game uses your Google Play Games player ID locally to check which player owns a save or pending score. We never ask you to send us your Google password.</p>
+<p>When signed in, the game may automatically send cleared stops, combo records, daily challenge dates and results, and achievement progress to Google at launch, on resume or after a win. This lets the game merge and restore progress. Cloud saves exclude your language, volume, selected bus style, privacy preferences and unfinished puzzles.</p>
+<p>The game also submits achievements and leaderboard scores to Google for stops cleared, best combo, Rush Hour time and daily challenge combo. Other players may see your gamer name, avatar, rank and scores depending on your Play Games profile and visibility settings. Turning off usage analytics does not disable these game services.</p>
+<h2>Managing and deleting game data</h2>
+<p>Clearing app storage or uninstalling the game does not automatically delete records held by Google. To remove online game data, select this game following <a href="https://support.google.com/googleplay/answer/9130646?hl=en">Google’s Play Games deletion instructions</a>. You may lose achievements and progress. Google retains and processes records according to its service policies and your account settings. Deleting online records leaves local copies on your devices. A later sync may upload them again. Check sign-in settings and local saves on each device before starting over.</p>
+<h2>Firebase services</h2>
+<h3>Usage &amp; crashes (off by default)</h3>
+<p>Tap the speaker in the top left of the game and find “Usage &amp; crashes” in settings. This switch is off by default and controls both features below, separately from your ad privacy choices. You can play with it off.</p>
+<p><strong>Google Analytics for Firebase.</strong> When you turn this on, we send gameplay events to Google to understand level difficulty, where players leave and whether ads display correctly. Events may include the level number, game mode, outcome, time spent, hints, undo actions, ad impressions and rewards, opening the share panel and joining challenges. Our custom events exclude challenge codes you enter and raw links.</p>
+<p>Analytics may also process an app instance ID, device model, operating system and app versions, language, approximate region and session duration. We have disabled advertising ID collection by Analytics. Because the project is linked to AdMob, Google can use analytics and ad revenue data across the two services to measure ad performance. The advertising section above describes AdMob’s own data processing.</p>
+<p><strong>Firebase Crashlytics.</strong> When enabled, crash reports sent to Google may include installation identifiers, device and operating system information, app version, stack traces and native crash diagnostics. Reports may also include the current level, game mode and recent activity logs to help us find and fix problems. When automatic collection is off, reports may still be stored temporarily on your device. Turning it back on may send any remaining reports.</p>
+<p><strong>Turning it off.</strong> Tap the same switch to stop sending new custom analytics events. The game resets local Analytics data and requests deletion of unsent crash reports. Disabling automatic Crashlytics collection takes effect the next time the app starts, so fully quit and reopen the game. Turning the switch off does not automatically delete data already sent.</p>
+<h3>Remote Config connects independently</h3>
+<p>At startup the game applies previously fetched settings and checks for updates in the background through Firebase Remote Config. Requests to Google may occur before you choose an age group, when ads are disabled or when “Usage &amp; crashes” is off. There is no separate in-game switch for Remote Config.</p>
+<p>To return applicable settings, Google processes information such as the Firebase installation ID, country or region code, language, time zone, operating system version, app ID, package name and SDK version. We use these settings to adjust interstitial ad intervals, daily challenges and review prompts. The minimum fetch interval is 12 hours. New settings generally take effect at the next launch. Offline, the game uses cached or built-in values.</p>
+<h3>Firebase data retention</h3>
+<p>Analytics user and event data retention depends on project settings. Google keeps crash stack traces, extracted native crash data and associated identifiers for 90 days before starting removal from live and backup systems. Firebase retains installation IDs used by Remote Config until the developer requests deletion. See <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a> and <a href="https://firebase.google.com/docs/android/play-data-disclosure">Android SDK data disclosures</a>. To request deletion, contact us at the email address above.</p>
 <h2>Web pages and support</h2>
 <p>When you visit these pages on GitHub Pages, GitHub logs your IP address for security. If you contact us, we use your email address, message and any attachments to handle your request. For a missing reward, you may include the level, approximate time and device model to help us investigate. Please do not send passwords or verification codes.</p>
 <h2>Retention, sharing and protection</h2>
 <p>We use QQ Mail to receive and reply to support requests. We retain support emails and attachments only for as long as necessary to handle your requests, provide customer support, resolve disputes and meet our legal obligations. When we no longer need this information, we delete or anonymize it. Google, GitHub and QQ Mail may process data outside your region. How long each provider keeps data depends on the service, account settings and applicable law. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
-<p>These pages use HTTPS on GitHub Pages. Game progress is stored in the app’s local storage. Support emails are stored in QQ Mail, where access depends on account security and authorization settings. If the law requires us to disclose information, we limit disclosure to what is required.</p>
+<p>These pages use HTTPS on GitHub Pages. Support emails are stored in QQ Mail, where access depends on account security and authorization settings. If the law requires us to disclose information, we limit disclosure to what is required.</p>
 <h2>Your rights and minors</h2>
 <p>Use the email above to request access, correction, a copy or deletion of your data, withdraw consent, object or complain. Tell us which feature and data your request concerns. We may need to verify your identity. We handle requests for data we control under applicable law. We cannot remotely erase progress stored only on your device. Use the Android storage controls described above to clear it. For data independently managed by a provider, you may need to use its settings or contact it directly. You may also complain to a competent authority under applicable law.</p>
 <p>This game is intended for players aged 13 and older. Minors should play with guardian guidance and obtain prior guardian consent where required by law. If you believe a child’s information has been mishandled, contact us at the email above. We will review the report and take any legally required steps, including deleting data we control where required.</p>
 <h2>Updates</h2>
 <p>We publish revisions and their effective dates on this page. If a change, such as a new use or sharing of data, requires additional notice or renewed consent under applicable law, we will follow those requirements.</p>
-<nav><a href="terms.html#en">Terms of Use</a><a href="#zh">简体中文</a></nav>
+<nav><a href="index.html#en">Game home</a><a href="terms.html#en">Terms of Use</a><a href="#zh">简体中文</a></nav>
 </article>
 </main>
 </body>

@@ -67,11 +67,13 @@ footer b{width:100%;text-align:center}
 <div lang="en">
 <p>The first rider needs a red bus. Can you clear a path before all four bays fill up?</p>
 <p>Tap each bus to send it along its arrow. Match the queue one color at a time, or line up a chain of departures across 500 stops in five cities.</p>
+<p>Play the main levels offline. Sign in to Google Play Games for cloud saves, 30 achievements and four leaderboards.</p>
 <p class="info">Free to play · Contains ads · Ages 13+</p>
 </div>
 <div lang="zh">
 <p>队首的乘客在等红色巴士。你能在四个车位停满之前，为它让出一条路吗？</p>
 <p>点击巴士，沿箭头方向发车。乘客依次登上同色巴士。选对发车时机，一步就能让多辆车接连出发。穿越五座城市，挑战 500 个站点。</p>
+<p>主线关卡支持离线游玩。登录 Google Play 游戏服务后，可同步云存档、解锁 30 项成就，挑战 4 个排行榜。</p>
 <p class="info">免费下载 · 含广告 · 适合 13 岁及以上玩家</p>
 </div>
 </section>
@@ -92,12 +94,13 @@ footer b{width:100%;text-align:center}
 <div><span lang="en">Rio</span><span lang="zh">里约</span></div>
 </div></div>
 <footer><b>© AndroidProgrammer</b><a href="mailto:1934390317@qq.com">1934390317@qq.com</a>
-<a id="privacy" href="https://lyyandroids.github.io/bus-route-stories-legal/privacy.html#en"><span lang="en">Privacy policy</span><span lang="zh">隐私政策</span></a>
-<a id="terms" href="https://lyyandroids.github.io/bus-route-stories-legal/terms.html#en"><span lang="en">Terms of use</span><span lang="zh">使用条款</span></a></footer>
+<a id="privacy" href="privacy.html#en"><span lang="en">Privacy policy</span><span lang="zh">隐私政策</span></a>
+<a id="terms" href="terms.html#en"><span lang="en">Terms of use</span><span lang="zh">使用条款</span></a></footer>
 <script>
 const el=id=>document.getElementById(id);
 const slides=[[2,'Clear the way','停车场解谜'],[1,'Rush Hour','高峰挑战'],[5,'Rio route','里约路线'],[7,'City passport','城市护照'],[8,'Daily challenge','每日挑战']];
-let index=0, zh=navigator.language.startsWith('zh');
+const useChinese=()=>location.hash==='#zh'||(location.hash!=='#en'&&navigator.language.startsWith('zh'));
+let index=0, zh=useChinese();
 function render(){
   const locale=zh?'zh':'en';
   document.documentElement.lang=locale;
@@ -112,7 +115,8 @@ function render(){
     if(!offset) el('caption').textContent=img.alt=slide[zh?2:1];
   }
 }
-el('lang').onclick=()=>{zh=!zh;render()};
+el('lang').onclick=()=>{location.hash=zh?'en':'zh'};
+window.addEventListener('hashchange',()=>{zh=useChinese();render()});
 el('prev').onclick=()=>{index=(index+slides.length-1)%slides.length;render()};
 el('next').onclick=()=>{index=(index+1)%slides.length;render()};
 render();
